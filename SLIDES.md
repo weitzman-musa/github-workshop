@@ -505,7 +505,7 @@ Finally, you can use the command line. This is the most powerful option, but it'
 
 ## Where is your code?
 
-- Your `git` client will download a copy of your repository to your computer. This is called "cloning" the repository. By default, it will be saved in a folder called "GitHub" in your home directory.
+- Your `git` client will download a copy of your repository to your computer. This is called "cloning" the repository. By default, it will be saved in a folder called "GitHub" in your "Documents" folder.
 
 ---
 
